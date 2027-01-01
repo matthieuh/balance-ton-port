@@ -16,7 +16,7 @@ required-features = ["bindgen"]
 
 [dependencies]
 btp-core = { path = "../btp-core" }
-uniffi = "=0.32.2"
+uniffi = "=0.33.0"
 thiserror = "2"
 
 [features]
